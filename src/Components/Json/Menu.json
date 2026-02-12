@@ -1,0 +1,67 @@
+[
+  {
+    "lable": "Home",
+    "link": "/",
+    "isDropdown": false,
+    "textColor": "text-red"
+  },
+  {
+    "lable": "Shop",
+    "link": "/shop",
+    "isDropdown": false,
+    "textColor": "text-green"
+  },
+  {
+    "lable": "Contact",
+    "link": "/",
+    "isDropdown": true,
+    "textColor": "text-totay",
+    "Dropdown":[
+        {
+            "lable":"Contact_page",
+            "link":"/contact_page",
+            "textColor":"text-light-green"
+        },
+          {
+            "lable":"Contact_page",
+            "link":"/contact_page",
+            "textColor":"text-light-green"
+        },
+          {
+            "lable":"Contact_page",
+            "link":"/contact_page",
+            "textColor":"text-light-green"
+        }
+    ]
+  },
+  {
+    "lable": "About",
+    "link": "/about",
+    "isDropdown": false,
+    "textColor": "text-yellow"
+  },
+  {
+    "lable": "Classes",
+    "link": "/classes",
+    "isDropdown": false,
+    "textColor": "text-orange"
+  },
+  {
+    "lable": "Teachers",
+    "link": "/teachers",
+    "isDropdown": false,
+    "textColor": "text-purple"
+  },
+  {
+    "lable": "Pages",
+    "link": "/pages",
+    "isDropdown": false,
+    "textColor": "text-sky-blue"
+  },
+  {
+    "lable": "Blog",
+    "link": "/blog",
+    "isDropdown": false,
+    "textColor": "text-pink"
+  }
+]

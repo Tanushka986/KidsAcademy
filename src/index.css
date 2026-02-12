@@ -1,0 +1,78 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Maven+Pro:wght@400..900&family=Oswald:wght@200..700&family=Playwrite+AU+SA:wght@100..400&family=Playwrite+CO+Guides&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: "Maven Pro", sans-serif;
+}
+
+/* Common css (style) */
+.text-red{
+    color:#E84E3A !important;
+}
+.text-yellow{
+    color:#FFC000 !important;
+}
+.text-orange{
+color:#fc870c !important;
+}
+.text-pink{
+    color:#922796 !important;
+}
+.text-sky-blue{
+    color:#14B7F1 !important;
+}
+.text-totay{
+color:#EE257C !important;
+}
+.text-light-green{
+    color:#8DC63F !important;
+}
+.text-black{
+    color:#000000 !important;
+}
+
+.text-red{
+    color:#E84E3A !important;
+}
+.text-purple{
+    color:#922796 !important;
+}
+.bg-red{
+    background-color:#E84E3A !important;
+}
+.bg-yellow{
+    background-color:#FFC000 !important;
+}
+.bg-orange{
+background-color:#fc870c !important;
+}
+.bg-pink{
+    background-color:hsl(327, 100%, 60%) !important;
+}
+.bg-purple{
+     background-color: hsl(327, 100%, 50%) !important;
+}
+.bg-sky-blue{
+   background-color:#14B7F1 !important;
+}
+.bg-totay{
+background-color:#EE257C !important;
+}
+.bg-light-green{
+    background-color:#8DC63F !important;
+}
+.bg-black{
+    background-color:#000000 !important;
+}
+ h1,h2,h3,h4,h5{
+    font-family:'Dancing',sans-serif;
+ }
+ a{
+    text-decoration:none !important;
+ }
+ .text-gray{
+    color:gray;
+ }
